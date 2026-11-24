@@ -1,0 +1,66 @@
+.pagina {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.apresentacao {
+  margin-bottom: 32px;
+  padding: 36px;
+  background-color: #e8eee8;
+  border-radius: 8px;
+}
+
+.apresentacao h1 {
+  margin-top: 0;
+  color: #35534a;
+  font-size: 36px;
+}
+
+.apresentacao p {
+  line-height: 1.6;
+}
+
+.apresentacao a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 16px;
+  background-color: #35534a;
+  border-radius: 4px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.apresentacao a:hover {
+  background-color: #263c35;
+}
+
+.pagina h2 {
+  color: #35534a;
+}
+
+.filmes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 700px) {
+  .filmes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .apresentacao {
+    padding: 24px;
+  }
+
+  .apresentacao h1 {
+    font-size: 30px;
+  }
+
+  .filmes {
+    grid-template-columns: 1fr;
+  }
+}

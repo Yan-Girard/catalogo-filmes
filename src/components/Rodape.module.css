@@ -1,0 +1,22 @@
+.rodape {
+  margin-top: 40px;
+  padding: 20px 5%;
+  background-color: #35534a;
+  color: #ffffff;
+  text-align: center;
+}
+
+.conteudo {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.marca {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.conteudo p {
+  margin: 8px 0;
+}

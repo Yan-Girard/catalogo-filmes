@@ -1,0 +1,24 @@
+.pagina {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.pagina h1,
+.pagina h2 {
+  color: #35534a;
+}
+
+.abertura {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.texto {
+  margin-top: 28px;
+}
+
+.texto p {
+  color: #555555;
+  line-height: 1.7;
+}

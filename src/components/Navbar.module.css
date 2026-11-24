@@ -1,0 +1,43 @@
+.cabecalho {
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+}
+
+.marca {
+  color: #35534a;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.menu a {
+  color: #333333;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #a64b37;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .menu {
+    gap: 14px;
+  }
+}
