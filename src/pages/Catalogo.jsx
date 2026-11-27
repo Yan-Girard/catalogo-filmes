@@ -6,8 +6,8 @@ function Catalogo() {
   return (
     <section className={styles.pagina}>
       <header className={styles.cabecalho}>
-        <h1>O catálogo</h1>
-        <p>Conheça os filmes desta seleção.</p>
+        <h1>Catálogo</h1>
+        <p>Conheça os filmes.</p>
       </header>
 
       <div className={styles.grade}>

@@ -7,8 +7,8 @@ function Home() {
   return (
     <div className={styles.pagina}>
       <section className={styles.apresentacao}>
-        <h1>Tem filme que fica com a gente.</h1>
-        <p>Uma seleção de histórias para escolher o próximo filme sem pressa.</p>
+        <h1>O filme que você busca pode estar aqui.</h1>
+        <p>Uma seleção de histórias para escolher o próximo filme.</p>
         <Link to="/catalogo">Ver catálogo</Link>
       </section>
 

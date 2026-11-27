@@ -7,7 +7,7 @@ function Rodape() {
       <div className={styles.conteudo}>
         <Link className={styles.marca} to="/">Entre cenas</Link>
         <p>Escolha seu próximo filme.</p>
-        <span>2026</span>
+        <span>Projeto de Dev Web</span>
       </div>
     </footer>
   );
