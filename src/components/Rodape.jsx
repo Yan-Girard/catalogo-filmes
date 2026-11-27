@@ -5,9 +5,9 @@ function Rodape() {
   return (
     <footer className={styles.rodape}>
       <div className={styles.conteudo}>
-        <Link className={styles.marca} to="/">entre cenas</Link>
-        <p>Feito para escolher o próximo filme. Sem dar spoiler.</p>
-        <span>© 2026</span>
+        <Link className={styles.marca} to="/">Entre cenas</Link>
+        <p>Escolha seu próximo filme.</p>
+        <span>2026</span>
       </div>
     </footer>
   );
